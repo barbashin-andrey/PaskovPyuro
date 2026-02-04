@@ -5,6 +5,8 @@
         static void Main(string[] args)
         {
             Console.WriteLine("Hello, World!");
+            int b = 10;
+            int number = 133;
         }
     }
 }
